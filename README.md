@@ -12,9 +12,25 @@ Take the flier in the lobby. One team animated Bernard reaching for it. Another 
 
 I gave independent reviewers the authority to accept work or send it back without waiting for me. In the honeymoon suite, a reviewer spotted a bare pillow. The yellow sweater appeared a beat too late, after the sleeping guest had rolled off the bed. The agents fixed the timing. Now you see the sweater as he rolls, but you can only pick it up once he lands.
 
-## Inside the mansion
+## Before and after
 
-The original game frame gave each team a starting point. The first test was how closely the browser view matched it. The next was what happened when the camera moved.
+On the **left** is *Day of the Tentacle Remastered*. On the **right** is the same room in my 3D browser experiment.
+
+### Hallway
+
+![Remastered on the left and 3D on the right. Bernard stands beside a mound of coins spilling from the vending machine onto the checkered floor.](screenshots/hallway.jpg)
+
+### Dr. Fred’s office
+
+![Remastered on the left and 3D on the right. Bernard passes the desk between a red chair and a high-backed swivel chair, with an open wall safe behind him.](screenshots/office.jpg)
+
+### Kitchen
+
+![Remastered on the left and 3D on the right. Bernard reaches toward the table between the coffee machine and microwave, with green booths along the back wall.](screenshots/kitchen.jpg)
+
+### Honeymoon suite
+
+![Remastered on the left and 3D on the right. Bernard stands behind a sleeping guest in striped pajamas on a bed with a heart-shaped headboard.](screenshots/suite.jpg)
 
 ## Credits and disclaimer
 
