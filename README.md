@@ -4,7 +4,7 @@ I’ve loved LucasArts adventures since I was a kid. The first time I walked Ber
 
 It took **less than 24 hours** with **Astra 6.3** in **Codex** to get the first playable version running in my browser. We’ve been tinkering with the mansion ever since.
 
-**[Play on desktop](https://dott3d.danieletortora.com/)** · [Watch the 16-second comparison](#comparison-reel)
+**[Play on desktop](https://dott3d.danieletortora.com/)** · [Watch the 16-second comparison](#comparison-reel) · [Read the technical article](STORY.md)
 
 **Use a Chromium-based browser such as Chrome, Brave, or Microsoft Edge on a desktop or laptop.** You’ll need WebGL 2 and a window at least 960 × 540 pixels. Firefox and Safari are unsupported.
 
@@ -77,6 +77,8 @@ I’d never used Blender or Three.js. I could, however, point to a picture of th
 The one agent I wouldn’t let write any game code was the supervisor. I wanted it to keep track of the whole mansion while teams worked in parallel. Once I’d explained why I liked one version of the lobby better than another, I gave an independent reviewer those same examples and the authority to send a room back.
 
 Deciding which parts of my job as a software engineer I could hand over turned out to be almost as much fun as playing the game.
+
+[From 2D artwork to a playable 3D mansion with Astra 6.3](STORY.md) goes into the room models, pathfinding and how I coordinated the teams in Codex.
 
 ## Credits and disclaimer
 
