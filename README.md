@@ -1,5 +1,7 @@
 # Day of the Tentacle 3D experiment
 
+[<img src="screenshots/hallway-hero.jpg" width="100%" alt="Play Day of the Tentacle 3D. Bernard stands beside a pile of quarters in the hallway with “Pick up quarters” selected.">](https://dott3d.danieletortora.com/)
+
 <h1 align="center"><a href="https://dott3d.danieletortora.com/">Play the game</a></h1>
 <p align="center">
   <strong><a href="https://dott3d.danieletortora.com/">https://dott3d.danieletortora.com/</a></strong><br>
