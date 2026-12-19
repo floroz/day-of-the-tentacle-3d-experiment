@@ -4,25 +4,48 @@
 
 **Would Edison Mansion’s crooked rooms still look right if I moved the camera?** I picked 40 frames from a *Day of the Tentacle* walkthrough and asked Astra 6.3 to coordinate a team of Codex agents. Their job was to turn those drawings into a place you can explore in a browser.
 
-[<img src="screenshots/lobby.jpg" width="66%" alt="Play in the 3D lobby, where Bernard stands under a crooked Welcome banner beside the grandfather clock.">](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)[<img src="media/comparison.jpg" width="33%" alt="Open the comparison reel. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](#comparison-reel)
+[<img src="screenshots/lobby.jpg" width="66%" alt="Play in the 3D lobby, where Bernard stands under a crooked Welcome banner beside the grandfather clock.">](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)[<img src="media/comparison.jpg" width="33%" alt="Watch the 15.8-second video. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](#comparison-reel)
 
 **Table of contents**
 
-1. [Comparison reel](#comparison-reel) (15.8 seconds)
+1. [The original game vs. the 3D mansion](#the-original-game-vs-the-3d-mansion)
+   - [Video (15.8 seconds)](#comparison-reel)
+   - [Before and after](#before-and-after)
+     - [Hallway](#hallway)
+     - [Dr. Fred’s office](#dr-freds-office)
+     - [Kitchen](#kitchen)
+     - [Honeymoon suite](#honeymoon-suite)
 2. [How to play](#how-to-play)
 3. [How I built it](#how-i-built-it)
-4. [Before and after](#before-and-after)
-   - [Hallway](#hallway)
-   - [Dr. Fred’s office](#dr-freds-office)
-   - [Kitchen](#kitchen)
-   - [Honeymoon suite](#honeymoon-suite)
-5. [Credits and disclaimer](#credits-and-disclaimer)
+4. [Credits and disclaimer](#credits-and-disclaimer)
 
-## Comparison reel
+## The original game vs. the 3D mansion
 
-The silent reel shows the *Remastered* walkthrough **on top** and my 3D version **below**. [MP4 file (7.6 MB)](media/Edison-Mansion-Comparison.mp4)
+<a name="comparison-reel"></a>
+
+In this 15.8-second silent video, the *Day of the Tentacle Remastered* walkthrough plays **on top** and my 3D version plays **below**. [MP4 file (7.6 MB)](media/Edison-Mansion-Comparison.mp4)
 
 https://github.com/user-attachments/assets/5c74a862-840e-49b3-975c-cb168a57933f
+
+### Before and after
+
+The same four rooms appear side by side below, with *Remastered* on the **left** and my 3D version on the **right**.
+
+#### Hallway
+
+![Remastered on the left and 3D on the right. Bernard stands beside a mound of coins spilling from the vending machine onto the checkered floor.](screenshots/hallway.jpg)
+
+#### Dr. Fred’s office
+
+![Remastered on the left and 3D on the right. Bernard passes the desk between a red chair and a high-backed swivel chair, with an open wall safe behind him.](screenshots/office.jpg)
+
+#### Kitchen
+
+![Remastered on the left and 3D on the right. Bernard reaches toward the table between the coffee machine and microwave, with green booths along the back wall.](screenshots/kitchen.jpg)
+
+#### Honeymoon suite
+
+![Remastered on the left and 3D on the right. Bernard stands behind a sleeping guest in striped pajamas on a bed with a heart-shaped headboard.](screenshots/suite.jpg)
 
 ## How to play
 
@@ -50,26 +73,6 @@ The agents wrote Python scripts to model the rooms and characters in Blender, fi
 Even picking up a flier took two teams. One animated Bernard’s reach. The other built his inventory. They agreed the flier should change hands the instant his fingers touched it. I had separate agents test that in the browser by pressing **Esc** just before contact. The flier had to stay in the rack and out of Bernard’s inventory.
 
 I asked independent reviewers to compare each scene with the original frames and gave them the final call on whether it needed another pass. In the honeymoon suite, one spotted a bare pillow as the guest rolled off the bed. The yellow sweater appeared a beat too late. Now you see it as he rolls, but you can only pick it up once he lands.
-
-## Before and after
-
-Each pair shows *Day of the Tentacle Remastered* on the **left** and the 3D experiment on the **right**.
-
-### Hallway
-
-![Remastered on the left and 3D on the right. Bernard stands beside a mound of coins spilling from the vending machine onto the checkered floor.](screenshots/hallway.jpg)
-
-### Dr. Fred’s office
-
-![Remastered on the left and 3D on the right. Bernard passes the desk between a red chair and a high-backed swivel chair, with an open wall safe behind him.](screenshots/office.jpg)
-
-### Kitchen
-
-![Remastered on the left and 3D on the right. Bernard reaches toward the table between the coffee machine and microwave, with green booths along the back wall.](screenshots/kitchen.jpg)
-
-### Honeymoon suite
-
-![Remastered on the left and 3D on the right. Bernard stands behind a sleeping guest in striped pajamas on a bed with a heart-shaped headboard.](screenshots/suite.jpg)
 
 ## Credits and disclaimer
 
