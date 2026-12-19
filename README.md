@@ -1,5 +1,7 @@
 # Day of the Tentacle 3D experiment
 
+> **Play in your browser** · Coming soon. The link to the desktop demo will appear here once it’s live.
+
 Would Edison Mansion’s crooked rooms still look right if I moved the camera?
 
 I used Codex and Astra 6.3 to find out. I picked frames from a walkthrough of *Day of the Tentacle* and asked the agents to build a mansion I could walk through in a desktop browser. I ruled out flat backdrops. I wanted to see the rooms from angles the original frames didn’t show.
