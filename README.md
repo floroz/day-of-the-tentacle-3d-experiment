@@ -4,7 +4,7 @@ I used **Astra 6.3** to orchestrate teams of **Codex agents** that turned 40 ref
 
 **[Play on desktop](https://dott3d.danieletortora.com/)** · [How I orchestrated the agents](#how-i-orchestrated-the-agents) · [Watch the comparison](#comparison-reel)
 
-**Use Chrome or Brave on desktop.** The tour requires a Chromium-based browser with WebGL 2 and a window at least 960 × 540 pixels. Firefox and Safari are unsupported.
+**Use a Chromium-based browser such as Chrome, Brave, or Microsoft Edge on a desktop or laptop.** You’ll need WebGL 2 and a window at least 960 × 540 pixels. Firefox and Safari are unsupported.
 
 [<img src="screenshots/hallway-hero.jpg" width="66%" alt="Play the 3D game. Bernard stands beside the candy machine in the Hallway with “Pick up quarters” selected. His inventory holds a crowbar, coffee, a fork and decaf.">](https://dott3d.danieletortora.com/)[<img src="media/comparison.jpg" width="33%" alt="Watch the 15.8-second video. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](#comparison-reel)
 
