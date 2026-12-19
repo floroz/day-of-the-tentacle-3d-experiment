@@ -1,8 +1,10 @@
 # Day of the Tentacle 3D experiment
 
-I used **Astra 6.3** to orchestrate teams of **Codex agents** that turned 40 reference frames from *Day of the Tentacle* into a 3D mansion you can explore in your browser. I designed the workflow so teams could build rooms in parallel, but only an independent reviewer could approve each scene.
+I’ve loved LucasArts adventures since I was a kid. The first time I walked Bernard across the lobby in 3D, it was the light coming through the blinds that got me. It felt just like the Edison Mansion I remembered.
 
-**[Play on desktop](https://dott3d.danieletortora.com/)** · [How I orchestrated the agents](#how-i-orchestrated-the-agents) · [Watch the comparison](#comparison-reel)
+It took **less than 24 hours** with **Astra 6.3** in **Codex** to get the first playable version running in my browser. We’ve been tinkering with the mansion ever since.
+
+**[Play on desktop](https://dott3d.danieletortora.com/)** · [Watch the 16-second comparison](#comparison-reel)
 
 **Use a Chromium-based browser such as Chrome, Brave, or Microsoft Edge on a desktop or laptop.** You’ll need WebGL 2 and a window at least 960 × 540 pixels. Firefox and Safari are unsupported.
 
@@ -10,35 +12,12 @@ I used **Astra 6.3** to orchestrate teams of **Codex agents** that turned 40 ref
 
 **Table of contents**
 
-1. [How I orchestrated the agents](#how-i-orchestrated-the-agents)
-2. [The original game vs. the 3D mansion](#the-original-game-vs-the-3d-mansion)
+1. [The original game vs. the 3D mansion](#the-original-game-vs-the-3d-mansion)
    - [Video (15.8 seconds)](#comparison-reel)
-   - [Before and after](#before-and-after)
-     - [Hallway](#hallway)
-     - [Dr. Fred’s office](#dr-freds-office)
-     - [Kitchen](#kitchen)
-     - [Honeymoon suite](#honeymoon-suite)
-3. [How to play](#how-to-play)
+   - [Before and after](#before-and-after) · [Hallway](#hallway) · [Dr. Fred’s office](#dr-freds-office) · [Kitchen](#kitchen) · [Honeymoon suite](#honeymoon-suite)
+2. [How to play](#how-to-play)
+3. [How I orchestrated the agents](#how-i-orchestrated-the-agents)
 4. [Credits and disclaimer](#credits-and-disclaimer)
-
-<a name="how-i-built-it"></a>
-
-## How I orchestrated the agents
-
-I wanted to see whether I could run several teams in parallel and still make the mansion feel like one place. A staircase had to match the drawing from the lobby, lead to the right room upstairs and let you walk back down. I divided that work among four kinds of agents.
-
-| Role | Responsibility |
-| --- | --- |
-| **Supervisors** | Split the work into small assignments, decide which teams can work in parallel, and give each team its own files to change. |
-| **Executors** | Build the sets, characters, animation, controls and sound. Capture each scene from the same angle as the reference so another agent can judge it. |
-| **Reviewers** | Compare the original frame, the proposed scene and the browser result. Accept the current stage, request a specific correction or put the decision on hold if evidence is missing. |
-| **Testers** | Play through the assembled mansion in a browser. Check all 40 door crossings, move the camera, interact with props and listen for sound cues. |
-
-**Approval applied to one stage at a time.** Once a reviewer approved a still, the executors used it as the reference for the 3D build. The reviewer then checked a fresh browser capture against both the still and the original frame. If the scene needed work, the executors made the correction and sent back a new capture.
-
-The file room shows why I kept gameplay tests separate. The light over a table looked right, but clicking the table did nothing. The 3D cone of light was catching the clicks. Shortening it made the table usable again.
-
-The executors wrote Python scripts to model the mansion and its characters in Blender. Three.js renders the models in real time using WebGL 2. For sound, the game mixes short excerpts from the walkthrough with synthesized effects. You may hear voices or actions from the recording.
 
 ## The original game vs. the 3D mansion
 
@@ -72,7 +51,7 @@ The same four rooms appear side by side below, with *Remastered* on the **left**
 
 Explore **18 present-day locations in 20 views** as Bernard, Hoagie and Laverne. You can solve a handful of inventory puzzles and move the camera within each set. The demo leaves out time travel and the full campaign.
 
-Check the download size and choose **Continue**. When the lobby is ready, press **Space** or click the start prompt. Other rooms load as you visit them.
+The title loads automatically. When you see **Press Space to start**, press **Space** or **Enter**, or click the prompt. The other rooms start downloading in the background as soon as the lobby is ready.
 
 **Try the grandfather clock first.** Click the pendulum to open the passage to the lab. Press **2** to find Hoagie upstairs or **3** to join Laverne at the convention. Press **1** to return to Bernard. Each traveler keeps a separate inventory and stays where you left them. See if you can get all three into the same room.
 
@@ -84,6 +63,20 @@ Check the download size and choose **Continue**. When the lobby is ready, press 
 | Find your way | **G** for the guest directory, **I** for nearby actions |
 | Manage actions | **Esc** to cancel, **B** to fold or reopen the panel |
 | Help, sound, fullscreen | **H** for help, **M** for sound, **F** for fullscreen |
+
+The game mixes short excerpts from the walkthrough with synthesized effects. You may hear voices or actions from the recording.
+
+<a name="how-i-built-it"></a>
+
+## How I orchestrated the agents
+
+I started with a single room. Once Bernard could walk up to a door, it seemed a bit rude to leave him there.
+
+I’d never used Blender or Three.js. I could, however, point to a picture of the lobby and tell you exactly what was wrong with the cactus. We tried a few interpretations of the original artwork. Once I’d picked one, the agents built the lobby walls and props in Three.js, then used Blender to calculate the lighting and model Bernard and the bell.
+
+The one agent I wouldn’t let write any game code was the supervisor. I wanted it to keep track of the whole mansion while teams worked in parallel. Once I’d explained why I liked one version of the lobby better than another, I gave an independent reviewer those same examples and the authority to send a room back.
+
+Deciding which parts of my job as a software engineer I could hand over turned out to be almost as much fun as playing the game.
 
 ## Credits and disclaimer
 
