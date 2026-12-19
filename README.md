@@ -1,12 +1,16 @@
 # Day of the Tentacle 3D experiment
 
-**[Play on desktop](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)** · **[Watch the 15.8-second reel](media/Edison-Mansion-Comparison.mp4?raw=true)** · [Controls](#how-to-play) · [Room comparisons](#before-and-after)
+**[Play on desktop](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)** · **[Watch the 15.8-second reel](#comparison-reel)** · [Controls](#how-to-play) · [Room comparisons](#before-and-after)
 
 **Would Edison Mansion’s crooked rooms still look right if I moved the camera?** I picked 40 frames from a *Day of the Tentacle* walkthrough and asked Astra 6.3 to coordinate a team of Codex agents. Their job was to turn those drawings into a place you can explore in a browser.
 
-[<img src="screenshots/lobby.jpg" width="66%" alt="Play in the 3D lobby, where Bernard stands under a crooked Welcome banner beside the grandfather clock.">](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)[<img src="media/comparison.jpg" width="33%" alt="Open the comparison reel. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](media/Edison-Mansion-Comparison.mp4?raw=true)
+[<img src="screenshots/lobby.jpg" width="66%" alt="Play in the 3D lobby, where Bernard stands under a crooked Welcome banner beside the grandfather clock.">](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)[<img src="media/comparison.jpg" width="33%" alt="Open the comparison reel. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](#comparison-reel)
+
+## Comparison reel
 
 The silent reel shows the *Remastered* walkthrough **on top** and my 3D version **below**. [MP4 file (7.6 MB)](media/Edison-Mansion-Comparison.mp4)
+
+https://github.com/user-attachments/assets/5c74a862-840e-49b3-975c-cb168a57933f
 
 ## How to play
 
