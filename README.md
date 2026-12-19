@@ -1,25 +1,44 @@
 # Day of the Tentacle 3D experiment
 
-**[Play on desktop](https://dott3d.danieletortora.com/)**
+I used **Astra 6.3** to orchestrate teams of **Codex agents** that turned 40 reference frames from *Day of the Tentacle* into a 3D mansion you can explore in your browser. I designed the workflow so teams could build rooms in parallel, but only an independent reviewer could approve each scene.
+
+**[Play on desktop](https://dott3d.danieletortora.com/)** · [How I orchestrated the agents](#how-i-orchestrated-the-agents) · [Watch the comparison](#comparison-reel)
 
 **Use Chrome or Brave on desktop.** The tour requires a Chromium-based browser with WebGL 2 and a window at least 960 × 540 pixels. Firefox and Safari are unsupported.
-
-**Would Edison Mansion’s crooked rooms still look right if I moved the camera?** I picked 40 frames from a *Day of the Tentacle* walkthrough and asked Astra 6.3 to coordinate a team of Codex agents. Their job was to turn those drawings into a place you can explore in a browser.
 
 [<img src="screenshots/lobby.jpg" width="66%" alt="Play in the 3D lobby, where Bernard stands under a crooked Welcome banner beside the grandfather clock.">](https://dott3d.danieletortora.com/)[<img src="media/comparison.jpg" width="33%" alt="Watch the 15.8-second video. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](#comparison-reel)
 
 **Table of contents**
 
-1. [The original game vs. the 3D mansion](#the-original-game-vs-the-3d-mansion)
+1. [How I orchestrated the agents](#how-i-orchestrated-the-agents)
+2. [The original game vs. the 3D mansion](#the-original-game-vs-the-3d-mansion)
    - [Video (15.8 seconds)](#comparison-reel)
    - [Before and after](#before-and-after)
      - [Hallway](#hallway)
      - [Dr. Fred’s office](#dr-freds-office)
      - [Kitchen](#kitchen)
      - [Honeymoon suite](#honeymoon-suite)
-2. [How to play](#how-to-play)
-3. [How I built it](#how-i-built-it)
+3. [How to play](#how-to-play)
 4. [Credits and disclaimer](#credits-and-disclaimer)
+
+<a name="how-i-built-it"></a>
+
+## How I orchestrated the agents
+
+I wanted to see whether I could run several teams in parallel and still make the mansion feel like one place. A staircase had to match the drawing from the lobby, lead to the right room upstairs and let you walk back down. I divided that work among four kinds of agents.
+
+| Role | Responsibility |
+| --- | --- |
+| **Supervisors** | Split the work into small assignments, decide which teams can work in parallel, and give each team its own files to change. |
+| **Executors** | Build the sets, characters, animation, controls and sound. Capture each scene from the same angle as the reference so another agent can judge it. |
+| **Reviewers** | Compare the original frame, the proposed scene and the browser result. Accept the current stage, request a specific correction or put the decision on hold if evidence is missing. |
+| **Testers** | Play through the assembled mansion in a browser. Check all 40 door crossings, move the camera, interact with props and listen for sound cues. |
+
+**Approval applied to one stage at a time.** Once a reviewer approved a still, the executors used it as the reference for the 3D build. The reviewer then checked a fresh browser capture against both the still and the original frame. If the scene needed work, the executors made the correction and sent back a new capture.
+
+The file room shows why I kept gameplay tests separate. The light over a table looked right, but clicking the table did nothing. The 3D cone of light was catching the clicks. Shortening it made the table usable again.
+
+The executors wrote Python scripts to model the mansion and its characters in Blender. Three.js renders the models in real time using WebGL 2. For sound, the game mixes short excerpts from the walkthrough with synthesized effects. You may hear voices or actions from the recording.
 
 ## The original game vs. the 3D mansion
 
@@ -65,16 +84,6 @@ Check the download size and choose **Continue**. When the lobby is ready, press 
 | Find your way | **G** for the guest directory, **I** for nearby actions |
 | Manage actions | **Esc** to cancel, **B** to fold or reopen the panel |
 | Help, sound, fullscreen | **H** for help, **M** for sound, **F** for fullscreen |
-
-## How I built it
-
-I ruled out flat backdrops. A staircase that looked right from the lobby still had to lead somewhere. I made one Codex agent the supervisor and asked it to split the work into small batches so teams could work in parallel without editing the same files.
-
-The agents wrote Python scripts to model the rooms and characters in Blender, filling in the parts the drawings never showed. Three.js renders the models in real time using WebGL 2. For sound, the game mixes short excerpts from the walkthrough with synthesized effects. You may hear voices or actions from the recording.
-
-Even picking up a flier took two teams. One animated Bernard’s reach. The other built his inventory. They agreed the flier should change hands the instant his fingers touched it. I had separate agents test that in the browser by pressing **Esc** just before contact. The flier had to stay in the rack and out of Bernard’s inventory.
-
-I asked independent reviewers to compare each scene with the original frames and gave them the final call on whether it needed another pass. In the honeymoon suite, one spotted a bare pillow as the guest rolled off the bed. The yellow sweater appeared a beat too late. Now you see it as he rolls, but you can only pick it up once he lands.
 
 ## Credits and disclaimer
 
