@@ -1,22 +1,43 @@
 # Day of the Tentacle 3D experiment
 
-> **Play in your browser** · Coming soon. The link to the desktop demo will appear here once it’s live.
+**[Play on desktop](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)** · **[Watch the 15.8-second reel](media/Edison-Mansion-Comparison.mp4?raw=true)** · [Controls](#how-to-play) · [Room comparisons](#before-and-after)
 
-Would Edison Mansion’s crooked rooms still look right if I moved the camera?
+**Would Edison Mansion’s crooked rooms still look right if I moved the camera?** I picked 40 frames from a *Day of the Tentacle* walkthrough and asked Astra 6.3 to coordinate a team of Codex agents. Their job was to turn those drawings into a place you can explore in a browser.
 
-I used Codex and Astra 6.3 to find out. I picked frames from a walkthrough of *Day of the Tentacle* and asked the agents to build a mansion I could walk through in a desktop browser. I ruled out flat backdrops. I wanted to see the rooms from angles the original frames didn’t show.
+[<img src="screenshots/lobby.jpg" width="66%" alt="Play in the 3D lobby, where Bernard stands under a crooked Welcome banner beside the grandfather clock.">](https://day-of-the-tentacle-3d-experiment.tortora87.workers.dev/)[<img src="media/comparison.jpg" width="33%" alt="Open the comparison reel. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](media/Edison-Mansion-Comparison.mp4?raw=true)
 
-I split the work across parallel Codex sessions and gave each one a specific job. I made one agent the supervisor, responsible for assigning small batches of work and keeping teams from editing the same files.
+The silent reel shows the *Remastered* walkthrough **on top** and my 3D version **below**. [MP4 file (7.6 MB)](media/Edison-Mansion-Comparison.mp4)
 
-The agents wrote Python scripts to model the rooms and characters in Blender. Three.js renders the exported geometry in real time using WebGL 2.
+## How to play
 
-Take the flier in the lobby. One team animated Bernard reaching for it. Another built his inventory. They had to agree on when the flier should leave the rack and appear in his inventory. I had separate agents test the interaction in the browser. They pressed Escape just before he touched the flier and checked that it stayed in the rack.
+Explore **18 present-day locations in 20 views** as Bernard, Hoagie and Laverne. You can solve a handful of inventory puzzles and move the camera within each set. The demo leaves out time travel and the full campaign.
 
-I gave independent reviewers the authority to accept work or send it back without waiting for me. In the honeymoon suite, a reviewer spotted a bare pillow. The yellow sweater appeared a beat too late, after the sleeping guest had rolled off the bed. The agents fixed the timing. Now you see the sweater as he rolls, but you can only pick it up once he lands.
+Use a desktop browser with WebGL 2 and a window at least 960 × 540 pixels. Check the download size and choose **Continue**. When the lobby is ready, press **Space** or click the start prompt. Other rooms load as you visit them.
+
+**Try the grandfather clock first.** Click the pendulum to open the passage to the lab. Press **2** to find Hoagie upstairs or **3** to join Laverne at the convention. Press **1** to return to Bernard. Each traveler keeps a separate inventory and stays where you left them. See if you can get all three into the same room.
+
+| Action | Controls |
+| --- | --- |
+| Walk | Click the floor, use WASD or press the arrow keys |
+| Interact | Click an object, character or exit. Right-click to choose an action |
+| Look around | Drag to turn, scroll to zoom, **R** to follow your character |
+| Find your way | **G** for the guest directory, **I** for nearby actions |
+| Manage actions | **Esc** to cancel, **B** to fold or reopen the panel |
+| Help, sound, fullscreen | **H** for help, **M** for sound, **F** for fullscreen |
+
+## How I built it
+
+I ruled out flat backdrops. A staircase that looked right from the lobby still had to lead somewhere. I made one Codex agent the supervisor and asked it to split the work into small batches so teams could work in parallel without editing the same files.
+
+The agents wrote Python scripts to model the rooms and characters in Blender, filling in the parts the drawings never showed. Three.js renders the models in real time using WebGL 2. For sound, the game mixes short excerpts from the walkthrough with synthesized effects. You may hear voices or actions from the recording.
+
+Even picking up a flier took two teams. One animated Bernard’s reach. The other built his inventory. They agreed the flier should change hands the instant his fingers touched it. I had separate agents test that in the browser by pressing **Esc** just before contact. The flier had to stay in the rack and out of Bernard’s inventory.
+
+I asked independent reviewers to compare each scene with the original frames and gave them the final call on whether it needed another pass. In the honeymoon suite, one spotted a bare pillow as the guest rolled off the bed. The yellow sweater appeared a beat too late. Now you see it as he rolls, but you can only pick it up once he lands.
 
 ## Before and after
 
-On the **left** is *Day of the Tentacle Remastered*. On the **right** is the same room in my 3D browser experiment.
+Each pair shows *Day of the Tentacle Remastered* on the **left** and the 3D experiment on the **right**.
 
 ### Hallway
 
