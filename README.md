@@ -1,29 +1,43 @@
 # Day of the Tentacle 3D experiment
 
-I’ve loved LucasArts adventures since I was a kid. The first time I walked Bernard across the lobby in 3D, it was the light coming through the blinds that got me. It felt just like the Edison Mansion I remembered.
+<h1 align="center"><a href="https://dott3d.danieletortora.com/">Play the game</a></h1>
+<p align="center">
+  <strong><a href="https://dott3d.danieletortora.com/">https://dott3d.danieletortora.com/</a></strong><br>
+  Desktop or laptop · Chrome, Brave or Edge · <a href="#how-to-play">Controls and requirements</a>
+</p>
 
-It took **less than 24 hours** with **Astra 6.3** in **Codex** to get the first playable version running in my browser. We’ve been tinkering with the mansion ever since.
+I wanted to see how far I could push Astra 6.3 in Codex by giving it several teams of agents to coordinate. I gave the agent in charge one restriction. It couldn’t write any of the game code.
 
-**[Play on desktop](https://dott3d.danieletortora.com/)** · [Watch the 16-second comparison](#comparison-reel) · [Read the technical article](STORY.md)
+I picked Day of the Tentacle because I know the Edison Mansion well enough to be incredibly picky about it. In less than 24 hours we had a first playable 3D version running in the browser. We’ve kept refining it since.
 
-**Use a Chromium-based browser such as Chrome, Brave, or Microsoft Edge on a desktop or laptop.** You’ll need WebGL 2 and a window at least 960 × 540 pixels. Firefox and Safari are unsupported.
+**[How I orchestrated the agents](#how-i-orchestrated-the-agents)** · [Technical post](https://github.com/floroz/day-of-the-tentacle-3d-experiment/blob/main/STORY.md) · [Watch the 16-second comparison](#comparison-reel) · [Before and after](#before-and-after)
 
-[<img src="screenshots/hallway-hero.jpg" width="66%" alt="Play the 3D game. Bernard stands beside the candy machine in the Hallway with “Pick up quarters” selected. His inventory holds a crowbar, coffee, a fork and decaf.">](https://dott3d.danieletortora.com/)[<img src="media/comparison.jpg" width="33%" alt="Watch the 15.8-second video. Coins spill across the hallway in the Remastered walkthrough above and in 3D below.">](#comparison-reel)
+<a name="how-i-built-it"></a>
 
-**Table of contents**
+## How I orchestrated the agents
 
-1. [The original game vs. the 3D mansion](#the-original-game-vs-the-3d-mansion)
-   - [Video (15.8 seconds)](#comparison-reel)
-   - [Before and after](#before-and-after) · [Hallway](#hallway) · [Dr. Fred’s office](#dr-freds-office) · [Kitchen](#kitchen) · [Honeymoon suite](#honeymoon-suite)
-2. [How to play](#how-to-play)
-3. [How I orchestrated the agents](#how-i-orchestrated-the-agents)
-4. [Credits and disclaimer](#credits-and-disclaimer)
+<p align="center">
+  <strong><a href="https://github.com/floroz/day-of-the-tentacle-3d-experiment/blob/main/STORY.md">Read the full technical post</a></strong><br>
+  <em>From 2D artwork to a playable 3D mansion with Astra 6.3</em>
+</p>
+
+We started with the lobby. The agents pulled frames from a walkthrough and tried a few interpretations of the room. I could point to the light coming through the blinds and explain why one version felt closer to the original. I also had quite a bit to say about the cactus.
+
+The agents built the lobby walls and props in Three.js and used Blender to work out the lighting and model Bernard and the bell. Once I could walk Bernard around the room, we had something concrete to work from.
+
+I wanted one conversation where I could keep track of the whole mansion. I’d play the latest build, take screenshots and give the supervisor a batch of feedback. It decided which changes depended on each other and sent the rest to separate teams in parallel. Each team lead could bring in its own specialists.
+
+Then I realised I’d given several teams the ability to work at once, only to have them queue up for me to approve each room.
+
+So I gave independent reviewers the original frames, the artwork I’d picked and my reasons for picking it. They could compare a screenshot from the browser with those references and send a room back for another pass while I carried on testing.
+
+Each team had its own Git worktree. At one point teams were telling me they’d finished changes I still couldn’t see in the build I was playing. So the supervisor took on integration too. It checked the branches, grouped changes that needed to land together, assigned one agent to integrate them and had another play through the combined build.
 
 ## The original game vs. the 3D mansion
 
 <a name="comparison-reel"></a>
 
-In this 15.8-second silent video, the *Day of the Tentacle Remastered* walkthrough plays **on top** and my 3D version plays **below**. [MP4 file (7.6 MB)](media/Edison-Mansion-Comparison.mp4)
+In this 15.8-second silent video, [Sup3rSaiy3n’s *Day of the Tentacle Remastered* walkthrough](https://www.youtube.com/watch?v=fdOlalvqXfc) plays **on top** and my 3D version plays **below**. [MP4 file (7.6 MB)](media/Edison-Mansion-Comparison.mp4)
 
 https://github.com/user-attachments/assets/5c74a862-840e-49b3-975c-cb168a57933f
 
@@ -49,6 +63,8 @@ The same four rooms appear side by side below, with *Remastered* on the **left**
 
 ## How to play
 
+**Use a Chromium-based browser such as Chrome, Brave, or Microsoft Edge on a desktop or laptop.** You’ll need WebGL 2 and a window at least 960 × 540 pixels. Firefox and Safari are unsupported.
+
 Explore **18 present-day locations in 20 views** as Bernard, Hoagie and Laverne. You can solve a handful of inventory puzzles and move the camera within each set. The demo leaves out time travel and the full campaign.
 
 The title loads automatically. When you see **Press Space to start**, press **Space** or **Enter**, or click the prompt. The other rooms start downloading in the background as soon as the lobby is ready.
@@ -65,20 +81,6 @@ The title loads automatically. When you see **Press Space to start**, press **Sp
 | Help, sound, fullscreen | **H** for help, **M** for sound, **F** for fullscreen |
 
 The game mixes short excerpts from the walkthrough with synthesized effects. You may hear voices or actions from the recording.
-
-<a name="how-i-built-it"></a>
-
-## How I orchestrated the agents
-
-I started with a single room. Once Bernard could walk up to a door, it seemed a bit rude to leave him there.
-
-I’d never used Blender or Three.js. I could, however, point to a picture of the lobby and tell you exactly what was wrong with the cactus. We tried a few interpretations of the original artwork. Once I’d picked one, the agents built the lobby walls and props in Three.js, then used Blender to calculate the lighting and model Bernard and the bell.
-
-The one agent I wouldn’t let write any game code was the supervisor. I wanted it to keep track of the whole mansion while teams worked in parallel. Once I’d explained why I liked one version of the lobby better than another, I gave an independent reviewer those same examples and the authority to send a room back.
-
-Deciding which parts of my job as a software engineer I could hand over turned out to be almost as much fun as playing the game.
-
-[From 2D artwork to a playable 3D mansion with Astra 6.3](STORY.md) goes into the room models, pathfinding and how I coordinated the teams in Codex.
 
 ## Credits and disclaimer
 
